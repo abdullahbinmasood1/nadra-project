@@ -1,36 +1,28 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Digital Citizen ID Registration & Verification System
 
-## Getting Started
+A full-stack web application inspired by NADRA's citizen registration process — built as a pre-internship showcase project.
 
-First, run the development server:
+## Overview
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+This system allows citizens to apply for a Digital ID, track their application status, and verify approved IDs — while an admin panel handles reviewing, approving, or rejecting applications and auto-generating CNIC numbers with a QR-coded digital ID card.
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Features
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+- **Citizen Application Form** — submit personal details to apply for a Digital ID
+- **Application Tracking** — check status (Pending / Approved / Rejected) using a tracking ID
+- **Admin Authentication** — secure login using hashed passwords and JWT sessions
+- **Admin Dashboard** — view all applications, approve or reject them
+- **Auto-Generated CNIC Numbers** — created automatically upon approval
+- **Digital ID Card** — a visual card with a scannable QR code, generated after approval
+- **Public CNIC Verification** — anyone can verify if a CNIC number is valid and approved
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Tech Stack
 
-## Learn More
+- **Frontend & Backend:** Next.js (App Router)
+- **Database:** PostgreSQL
+- **ORM:** Prisma
+- **Styling:** Tailwind CSS
+- **Authentication:** JWT + bcrypt (password hashing)
+- **QR Code Generation:** qrcode.react
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Project Structure
